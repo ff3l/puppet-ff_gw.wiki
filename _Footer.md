@@ -1,1 +1,1 @@
-Test custom footer
+Freifunk Dreiländereck Projekt Puppet
